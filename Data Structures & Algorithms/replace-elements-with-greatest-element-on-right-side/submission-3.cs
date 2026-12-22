@@ -1,0 +1,15 @@
+public class Solution {
+    public int[] ReplaceElements(int[] arr) {
+        int n = arr.Length;
+        int highest = arr[n-1];
+        for(int i=n-2; i>=0; i--){
+            int temp = arr[i];
+            arr[i]=highest;
+            if(temp>highest){
+                highest=temp;
+            }
+        }
+        arr[n-1]=-1;
+        return arr;
+    }
+}
